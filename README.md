@@ -1,10 +1,12 @@
-# The Funniest One-Line Excuse Your Washing Machine Gave for Eating One Sock
+# The Funniest One-Line Excuse Your Washing Machine Would Give
 
-[![make.fun](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
-[![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/vickyair1/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/leaderboard)
-[![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/vickyair1/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
+[![Competition](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
+[![Rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/vickyair1/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/rank.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
+[![Reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/vickyair1/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf/reward.svg)](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf)
 
-One deadpan line, 138 characters, in the washing machine's own voice: fourteen years of coins in the drum, a lint filter never cleaned, and the striped sock kept as back pay. `main.py` writes it exactly to `/output/entry.txt` with only the Python standard library.
+## Entry
+
+> Fourteen years of coins rattling in my drum, a lint filter you've never cleaned, and you want the striped sock back? Consider it back pay.
 
 ## Run
 
@@ -12,10 +14,4 @@ One deadpan line, 138 characters, in the washing machine's own voice: fourteen y
 python3 main.py
 ```
 
-## Bounty
-
-https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-washing-b52555bf
-
-## License
-
-MIT
+Writes `entry.txt` (exactly 138 bytes, no trailing newline) to `$MAKEFUN_OUTPUT_DIR`, or `/output` if unset. The script validates the byte count before writing and uses only the Python standard library (`pathlib`).
